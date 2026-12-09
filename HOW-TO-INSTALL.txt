@@ -4,9 +4,9 @@ ChirpSpan plays each bird's call when it's played in Wingspan on
 Board Game Arena. It works in Chrome, Edge and Brave on a computer.
 
 0. DOWNLOAD
-   Go to  https://github.com/a03326495/chirpspan/releases/latest
-   Under "Assets", click  chirpspan-0.8.1.zip  (the version number may
-   be newer) to download it. You don't need a GitHub account.
+   Click this link to download the latest version (no GitHub account
+   needed):
+   https://github.com/a03326495/chirpspan/raw/main/download/chirpspan-0.8.1.zip
 
 1. UNZIP
    Unzip the downloaded zip (on Windows: right-click it,
