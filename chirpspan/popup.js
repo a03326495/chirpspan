@@ -55,6 +55,7 @@ const save = (k, v) => chrome.storage.local.set({ [k]: v });
 $('enabled').onchange = e => save('enabled', e.target.checked);
 $('onlyMine').onchange = e => save('onlyMine', e.target.checked);
 $('version').textContent = 'v' + chrome.runtime.getManifest().version;
+$('sumVersion').textContent = 'v' + chrome.runtime.getManifest().version;
 $('debug').onchange = e => save('debug', e.target.checked);
 $('normalize').onchange = e => save('normalize', e.target.checked);
 $('pageLog').onchange = e => save('pageLog', e.target.value);
