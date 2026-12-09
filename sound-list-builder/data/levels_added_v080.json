@@ -1,0 +1,152 @@
+{
+ "i:34563.wav": {
+  "t": 0.9,
+  "g": 0.756,
+  "G": 0.756,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:655405.wav": {
+  "t": 0.15,
+  "g": 2.821,
+  "G": 2.821,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:779580.wav": {
+  "t": 0,
+  "g": 1.199,
+  "G": 1.199,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:265820.wav": {
+  "t": 0,
+  "g": 4.011,
+  "G": 4.011,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1683378.mp3": {
+  "t": 0.3,
+  "g": 3.478,
+  "G": 3.478,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:488055.wav": {
+  "t": 0,
+  "g": 2.261,
+  "G": 0.971,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1526308.wav": {
+  "t": 0.5,
+  "g": 0.785,
+  "G": 0.785,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:858815.m4a": {
+  "t": 1.9,
+  "g": 2.064,
+  "G": 2.064,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:471190.wav": {
+  "t": 0.3,
+  "g": 1.978,
+  "G": 1.978,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1423641.m4a": {
+  "t": 0,
+  "g": 0.405,
+  "G": 0.405,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:401970.wav": {
+  "t": 0.45,
+  "g": 0.927,
+  "G": 0.927,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:664910.m4a": {
+  "t": 0.5,
+  "g": 1.27,
+  "G": 1.27,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:784933.m4a": {
+  "t": 0.2,
+  "g": 1.093,
+  "G": 1.093,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:430988.wav": {
+  "t": 0,
+  "g": 0.618,
+  "G": 0.618,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:430245.mp3": {
+  "t": 0.1,
+  "g": 1.274,
+  "G": 1.274,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1428978.wav": {
+  "t": 0,
+  "g": 1,
+  "G": 1,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1027846.m4a": {
+  "t": 0.15,
+  "g": 0.527,
+  "G": 0.527,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:416126.wav": {
+  "t": 2.4,
+  "g": 5.828,
+  "G": 5.828,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:195183.wav": {
+  "t": 1.25,
+  "g": 1.044,
+  "G": 1.044,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1912038.wav": {
+  "t": 0.75,
+  "g": 1.585,
+  "G": 1.396,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1485114.m4a": {
+  "t": 0.1,
+  "g": 7.389,
+  "G": 7.389,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:1466875.m4a": {
+  "t": 0.5,
+  "g": 1.24,
+  "G": 1.24,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:42653.wav": {
+  "t": 0.5,
+  "g": 1.526,
+  "G": 1.526,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "i:543984.wav": {
+  "t": 0,
+  "g": 10,
+  "G": 10,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ },
+ "c:Pelecanus erythrorhynchos - American White Pelican XC175255.mp3": {
+  "t": 0,
+  "g": 3.892,
+  "G": 3.892,
+  "measured": "2026-12-06 in Chrome (decodeAudioData at 32 kHz) with loudness.js"
+ }
+}

@@ -1,0 +1,48 @@
+CHIRPSPAN - INSTALLATION (Google Chrome on a computer)
+
+1. UNZIP
+   Unzip chirpspan.zip and move the "chirpspan" folder somewhere it can
+   stay, such as your Documents folder. Chrome runs the extension from
+   this folder, so don't delete or move it later.
+
+2. OPEN THE EXTENSIONS PAGE
+   In Chrome, type  chrome://extensions  into the address bar and press Enter.
+
+3. TURN ON DEVELOPER MODE
+   Click the "Developer mode" switch in the top-right corner.
+   Leave it on. If it's turned off, Chrome disables ChirpSpan.
+
+4. LOAD CHIRPSPAN
+   Click "Load unpacked" and select the "chirpspan" folder
+   (the folder that contains manifest.json).
+   A ChirpSpan card appears on the page.
+
+5. PIN THE ICON (optional)
+   Click the puzzle-piece icon to the right of the address bar,
+   then click the pin next to ChirpSpan.
+
+6. TEST IT
+   Click the ChirpSpan icon, type "Bald Eagle" in "Test a bird",
+   and click Play. You should hear a call.
+
+7. PLAY
+   Open a Wingspan game or replay on Board Game Arena. After a few
+   seconds, a small ChirpSpan box in the bottom-left corner says
+   "Watching for birds being played". Each bird played after that
+   plays its call.
+
+---------------------------------------------------------------
+UPDATING TO A NEW VERSION
+   Replace the files in your chirpspan folder with the new ones.
+   On chrome://extensions, click the circular reload arrow on the
+   ChirpSpan card, then refresh any open Board Game Arena tabs.
+
+IF YOU INSTALLED THE EARLIER VERSION ("Wingspan Bird Calls")
+   Click "Remove" on its card in chrome://extensions so you don't
+   hear every call twice.
+
+OTHER BROWSERS
+   Edge:  go to  edge://extensions , turn on "Developer mode",
+          then click "Load unpacked".
+   Brave: go to  brave://extensions  and follow the same steps as Chrome.
+   Phones and tablets aren't supported.

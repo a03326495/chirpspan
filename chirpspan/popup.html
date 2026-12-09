@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 13px system-ui, sans-serif; width: 300px; margin: 12px; color: #222; }
+  h1 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 7px; }
+  h1 img { width: 24px; height: 24px; border-radius: 5px; }
+  details { margin-top: 10px; border-top: 1px solid #ddd; padding-top: 6px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 6px 0; }
+  details ul { margin: 4px 0; padding-left: 18px; }
+  label { display: block; margin: 8px 0 3px; font-weight: 600; }
+  input[type=text], select { width: 100%; box-sizing: border-box; padding: 4px; }
+  .row { display: flex; gap: 6px; align-items: center; }
+  .row input[type=range] { flex: 1; }
+  button { padding: 4px 8px; margin-top: 6px; }
+  small, .muted { color: #666; }
+  #status { margin-top: 10px; padding: 6px; background: #f3f3f3; border-radius: 4px; min-height: 16px; word-wrap: break-word; }
+  a { color: #2a6; }
+</style>
+</head>
+<body>
+  <h1><img src="icons/icon48.png" alt="">ChirpSpan</h1>
+
+  <label class="row"><input type="checkbox" id="enabled"> Enabled</label>
+  <label class="row" title="Uses the player you're signed in as on BGA. When you're only watching, calls play for everyone."><input type="checkbox" id="onlyMine"> Only my birds (not other players')</label>
+
+  <label>Volume</label>
+  <div class="row"><input type="range" id="volume" min="0" max="1" step="0.05"><span id="volVal"></span></div>
+
+  <label class="row"><input type="checkbox" id="normalize"> Even out volume between recordings</label>
+
+  <label>Max clip length (seconds, 0 = full)</label>
+  <input type="text" id="maxSeconds">
+
+  <label for="trigger">Play a call when…</label>
+  <select id="trigger">
+    <option value="plays">a bird is played (recommended)</option>
+    <option value="any">any bird is mentioned (draws, tucks, powers too)</option>
+  </select>
+
+  <label for="pageLog">Log panel on the BGA page</label>
+  <select id="pageLog">
+    <option value="all">Show calls played, missing recordings and errors</option>
+    <option value="problems">Only missing recordings and errors</option>
+    <option value="off">Off</option>
+  </select>
+
+  <label class="row"><input type="checkbox" id="debug"> Debug logging (page console)</label>
+
+  <label for="test">Test a bird</label>
+  <input type="text" id="test" list="birdlist" placeholder="e.g. Bald Eagle">
+  <datalist id="birdlist"></datalist>
+  <div class="row">
+    <button id="play">Play</button>
+    <button id="stop">Stop</button>
+    <button id="clear" title="Forget chosen recordings and pick again">Clear cache</button>
+  </div>
+
+  <div id="status" class="muted"></div>
+
+  <details id="about">
+    <summary>About</summary>
+    <p>ChirpSpan <span id="version"></span> plays each bird's call when it's played in Wingspan on Board Game Arena. Unofficial fan project.</p>
+    <p><b>Playtesters</b> (BGA):</p>
+    <ul><li>Jason K87</li><li>Hiddennessie</li><li>knuckes21</li><li>loadedgoat</li></ul>
+    <p>Vibe coded by Kent Thompson with Claude.</p>
+    <p><a href="https://github.com/a03326495/chirpspan/issues" target="_blank" rel="noopener">Report a bug</a></p>
+    <p class="muted">Recordings: Wikimedia Commons and iNaturalist recordists (each clip's credit shows above after it plays). Bird list: <a href="https://github.com/navarog/wingsearch" target="_blank" rel="noopener">Wingsearch</a>. License: GPLv3.</p>
+  </details>
+
+  <script src="birds.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
