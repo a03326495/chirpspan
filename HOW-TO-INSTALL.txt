@@ -1,0 +1,62 @@
+CHIRPSPAN - HOW TO INSTALL (Google Chrome on a computer)
+
+ChirpSpan plays each bird's call when it's played in Wingspan on
+Board Game Arena. It works in Chrome, Edge and Brave on a computer.
+
+0. DOWNLOAD
+   Go to  https://github.com/a03326495/chirpspan/releases/latest
+   Under "Assets", click  chirpspan-0.8.1.zip  (the version number may
+   be newer) to download it. You don't need a GitHub account.
+
+1. UNZIP
+   Unzip the downloaded zip (on Windows: right-click it,
+   choose "Extract All") and move the "chirpspan" folder somewhere it can
+   stay, such as your Documents folder. Chrome runs the extension from
+   this folder, so don't delete or move it later.
+
+2. OPEN THE EXTENSIONS PAGE
+   In Chrome, type  chrome://extensions  into the address bar and press Enter.
+
+3. TURN ON DEVELOPER MODE
+   Click the "Developer mode" switch in the top-right corner.
+   Leave it on. If it's turned off, Chrome disables ChirpSpan.
+
+4. LOAD CHIRPSPAN
+   Click "Load unpacked" and select the "chirpspan" folder
+   (the folder that contains manifest.json).
+   A ChirpSpan card appears on the page.
+
+5. PIN THE ICON (optional)
+   Click the puzzle-piece icon to the right of the address bar,
+   then click the pin next to ChirpSpan.
+
+6. TEST IT
+   Click the ChirpSpan icon, type "Bald Eagle" in "Test a bird",
+   and click Play. You should hear a call.
+
+7. PLAY
+   Open a Wingspan game or replay on Board Game Arena. After a few
+   seconds, a small ChirpSpan box in the bottom-right corner says
+   "Watching for birds being played". Each bird played after that
+   plays its call.
+
+---------------------------------------------------------------
+UPDATING TO A NEW VERSION
+   Replace the files in your chirpspan folder with the new ones.
+   On chrome://extensions, click the circular reload arrow on the
+   ChirpSpan card, then refresh any open Board Game Arena tabs.
+
+IF YOU INSTALLED THE EARLIER VERSION ("Wingspan Bird Calls")
+   Click "Remove" on its card in chrome://extensions so you don't
+   hear every call twice.
+
+OTHER BROWSERS
+   Edge:  go to  edge://extensions , turn on "Developer mode",
+          then click "Load unpacked".
+   Brave: go to  brave://extensions  and follow the same steps as Chrome.
+   Phones and tablets aren't supported.
+
+FOUND A BUG?
+   Report it at  https://github.com/a03326495/chirpspan/issues
+   (click "New issue"; a free GitHub account is needed).
+   Or click the ChirpSpan icon, open "About", and click "Report a bug".
