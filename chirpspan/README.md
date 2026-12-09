@@ -57,7 +57,7 @@ See **INSTALL.txt**. Short version: unzip, go to `chrome://extensions`, turn on 
   If a file can't be downloaded or decoded, it plays without normalization and the panel says so.
   A clip that never loads is skipped after 60 s.
 ## Log panel on the BGA page
-A small box in the bottom-left corner of the game page shows what the extension is doing:
+A small box in the bottom-right corner of the game page shows what the extension is doing (drag its header to move it; it remembers where you put it):
 - `Watching for birds being played` once it finds the game log (if this never appears, it isn't seeing the log).
 - ℹ `Bird not recognized, no call played: "…"` if a play line names a bird that isn't in the card list.
 - ℹ a warning if BGA is showing the game in a language other than English (no calls can play then).

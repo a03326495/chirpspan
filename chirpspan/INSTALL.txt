@@ -27,7 +27,7 @@ CHIRPSPAN - INSTALLATION (Google Chrome on a computer)
 
 7. PLAY
    Open a Wingspan game or replay on Board Game Arena. After a few
-   seconds, a small ChirpSpan box in the bottom-left corner says
+   seconds, a small ChirpSpan box in the bottom-right corner says
    "Watching for birds being played". Each bird played after that
    plays its call.
 

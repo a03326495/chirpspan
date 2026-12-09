@@ -68,11 +68,11 @@
       const root = host.attachShadow({ mode: 'open' });
       root.innerHTML = `
         <style>
-          .box { position: fixed; left: 10px; bottom: 10px; z-index: 2147483000; width: 340px;
+          .box { position: fixed; right: 10px; bottom: 10px; z-index: 2147483000; width: 340px;
                  font: 12px/1.35 system-ui, sans-serif; color: #222; background: rgba(255,255,255,.96);
                  border: 1px solid #9aa; border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
           .hdr { display: flex; align-items: center; gap: 6px; padding: 4px 6px; background: #2f5d50; color: #fff;
-                 border-radius: 5px 5px 0 0; cursor: pointer; user-select: none; }
+                 border-radius: 5px 5px 0 0; cursor: move; user-select: none; touch-action: none; }
           .hdr b { flex: 1; font-weight: 600; display: flex; align-items: center; gap: 5px; }
           .hdr img { width: 16px; height: 16px; border-radius: 3px; }
           .hdr button { all: unset; cursor: pointer; padding: 0 4px; font-size: 13px; }
@@ -88,7 +88,7 @@
           .collapsed .hdr { border-radius: 5px; }
         </style>
         <div class="box">
-          <div class="hdr" title="Click to collapse/expand">
+          <div class="hdr" title="Drag to move, click to collapse/expand">
             <b><img src="${ICON}" alt="">ChirpSpan</b><span class="count"></span>
             <button class="clear" title="Clear log">\u{1F5D1}</button>
             <button class="close" title="Hide (change in the extension popup)">✕</button>
@@ -98,16 +98,61 @@
       box = root.querySelector('.box');
       list = root.querySelector('.list');
       countEl = root.querySelector('.count');
-      root.querySelector('.hdr').addEventListener('click', e => {
+      const hdr = root.querySelector('.hdr');
+      // Drag the header to move the panel. Position is kept as distance from the bottom-right
+      // corner (so it stays put when the window is resized) and remembered across pages.
+      let drag = null, dragged = false;
+      hdr.addEventListener('pointerdown', e => {
+        if (e.button !== 0 || e.target.closest('button')) return;
+        const r = box.getBoundingClientRect();
+        drag = { dx: e.clientX - r.left, dy: e.clientY - r.top, x0: e.clientX, y0: e.clientY };
+        dragged = false;
+        hdr.setPointerCapture(e.pointerId);
+      });
+      hdr.addEventListener('pointermove', e => {
+        if (!drag) return;
+        if (!dragged && Math.hypot(e.clientX - drag.x0, e.clientY - drag.y0) < 4) return;
+        dragged = true;
+        const r = box.getBoundingClientRect();
+        placeAt(innerWidth - (e.clientX - drag.dx) - r.width, innerHeight - (e.clientY - drag.dy) - r.height);
+      });
+      const endDrag = () => {
+        if (drag && dragged) chrome.storage.local.set({ panelPos: pos }).catch(() => {});
+        drag = null;
+      };
+      hdr.addEventListener('pointerup', endDrag);
+      hdr.addEventListener('pointercancel', endDrag);
+      hdr.addEventListener('click', e => {
         if (e.target.closest('button')) return;
+        if (dragged) { dragged = false; return; }
         collapsed = !collapsed;
         box.classList.toggle('collapsed', collapsed);
+        placeAt(pos.right, pos.bottom);
         if (!collapsed) { unseen = 0; countEl.style.display = 'none'; }
       });
       root.querySelector('.clear').addEventListener('click', () => { list.textContent = ''; unseen = 0; countEl.style.display = 'none'; });
       root.querySelector('.close').addEventListener('click', () => { host.remove(); host = null; hiddenByUser = true; });
       (document.body || document.documentElement).appendChild(host);
+      placeAt(pos.right, pos.bottom);
     }
+
+    // Distance of the panel from the right and bottom edges of the window.
+    let pos = { right: 10, bottom: 10 };
+    chrome.storage.local.get('panelPos').then(s => {
+      const p = s.panelPos;
+      if (p && Number.isFinite(p.right) && Number.isFinite(p.bottom)) { pos = p; if (box) placeAt(pos.right, pos.bottom); }
+    }).catch(() => {});
+    function placeAt(right, bottom) {
+      if (!box) return;
+      const r = box.getBoundingClientRect();
+      // Keep the whole header on screen.
+      right = Math.min(Math.max(right, 0), Math.max(0, innerWidth - r.width));
+      bottom = Math.min(Math.max(bottom, 0), Math.max(0, innerHeight - r.height));
+      pos = { right: Math.round(right), bottom: Math.round(bottom) };
+      box.style.right = pos.right + 'px';
+      box.style.bottom = pos.bottom + 'px';
+    }
+    addEventListener('resize', () => placeAt(pos.right, pos.bottom));
 
     let hiddenByUser = false;
     function add(level, text) {
@@ -120,6 +165,7 @@
       row.append(t, (level === 'error' ? '⚠ ' : level === 'warn' ? 'ℹ ' : '') + text);
       list.prepend(row);
       while (list.children.length > MAX) list.lastChild.remove();
+      if (pos.bottom > 0) placeAt(pos.right, pos.bottom); // taller box: keep header on screen
       if (collapsed && level !== 'info') { unseen++; countEl.textContent = unseen; countEl.style.display = 'inline'; }
     }
     function applySetting() {
