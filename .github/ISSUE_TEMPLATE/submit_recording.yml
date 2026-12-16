@@ -1,0 +1,68 @@
+name: Send in a bird recording
+description: Have a recording of a bird ChirpSpan is missing? Share it here.
+title: "[Recording] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! ChirpSpan plays a real recording of each bird when it's played in Wingspan, and some birds still don't have one. The [wanted list](https://github.com/a03326495/chirpspan/blob/main/WANTED.md) shows which ones.
+
+        **Two things we need:**
+        1. It has to be the exact bird on the card. A similar species or a different subspecies won't work.
+        2. It needs a Creative Commons license or be public domain, so ChirpSpan is allowed to play it.
+
+        **Easiest way to share it:** post it on [iNaturalist](https://www.inaturalist.org) as an observation with the sound attached, and give it a Creative Commons license. For birds that have no sound yet, ChirpSpan already looks on iNaturalist, so once the observation is identified as that species it may start playing with no update needed. [Wikimedia Commons](https://commons.wikimedia.org), [xeno-canto](https://xeno-canto.org) and [Freesound](https://freesound.org) are fine too.
+
+        Then fill in the boxes below. Only the starred ones are required.
+  - type: input
+    id: bird
+    attributes:
+      label: Which bird?
+      description: The name on the Wingspan card. The scientific name helps too, if you know it.
+      placeholder: e.g. Tufted Puffin (Fratercula cirrhata)
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the recording
+      description: Paste the web address of the recording or its iNaturalist observation. If it isn't online anywhere yet, write "attached" and add it in the last box.
+      placeholder: https://www.inaturalist.org/observations/...
+    validations:
+      required: true
+  - type: input
+    id: recordist
+    attributes:
+      label: Who recorded it?
+      description: The name or username to credit. ChirpSpan shows this credit when the sound plays.
+      placeholder: e.g. Jane Smith, or "me" plus the name you'd like shown
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: What license is it shared under?
+      description: On iNaturalist and Wikimedia Commons this is shown next to the sound. If you made the recording, you get to choose.
+      options:
+        - "CC0 / public domain: anyone can use it, no credit needed"
+        - "CC BY: anyone can use it if they give credit"
+        - "CC BY-SA: anyone can use it with credit, and copies keep the same license"
+        - "CC BY-NC: free, non-commercial use with credit"
+        - "Another Creative Commons license (say which in the last box)"
+        - "Not sure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: This is the exact bird named above, not a similar species or a different subspecies.
+          required: true
+        - label: You can clearly hear the bird (not mostly wind, waves or people talking).
+        - label: I made this recording myself.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (optional)
+      description: Where and when it was recorded, or which part of the clip has the best call. If the recording isn't online anywhere, put it in a .zip file and drag the zip into this box.

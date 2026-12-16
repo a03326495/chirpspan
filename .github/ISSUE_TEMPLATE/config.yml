@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Birds that need a recording
+    url: https://github.com/a03326495/chirpspan/blob/main/WANTED.md
+    about: See which birds ChirpSpan has no good recording for yet.

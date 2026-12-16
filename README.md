@@ -9,6 +9,8 @@ Unofficial fan project, GPLv3.
   [chirpspan/INSTALL.txt](chirpspan/INSTALL.txt).
 - `sound-list-builder/` rebuilds `sounds.js` (which recording each bird uses).
 
+Have a recording of a bird ChirpSpan is missing? See the [wanted list](WANTED.md) and [send it in](https://github.com/a03326495/chirpspan/issues/new?template=submit_recording.yml).
+
 Found a bug? [Open an issue](https://github.com/a03326495/chirpspan/issues/new/choose).
 
 Vibe coded by Kent Thompson with Claude.
